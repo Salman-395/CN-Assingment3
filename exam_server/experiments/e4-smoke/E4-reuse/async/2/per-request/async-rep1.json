@@ -1,0 +1,41 @@
+{
+  "config": {
+    "host": "127.0.0.1",
+    "port": 54433,
+    "clients": 2,
+    "duration": 0.2,
+    "interval": 1.0,
+    "arrival": "uniform",
+    "arrival_seconds": 0.2,
+    "disconnect_rate": 0.0,
+    "reconnect_max": 2,
+    "submit_spread": 0.0,
+    "mode": "per-request",
+    "slow_client_ms": 0,
+    "timeout": 10,
+    "seed": 1009
+  },
+  "results": {
+    "logins": 2,
+    "reconnects": 0,
+    "connections": 10,
+    "saves": 2,
+    "heartbeats": 2,
+    "submits": 2,
+    "errors": 0
+  },
+  "errors_by_type": {},
+  "save_latency": {
+    "count": 2,
+    "mean_ms": 5.06,
+    "p95_ms": 4.9,
+    "p99_ms": 4.9
+  },
+  "submit_latency": {
+    "count": 2,
+    "mean_ms": 11.97,
+    "p95_ms": 5.37,
+    "p99_ms": 5.37
+  },
+  "seed": 1009
+}

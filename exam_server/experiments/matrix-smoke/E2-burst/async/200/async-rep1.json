@@ -1,0 +1,39 @@
+{
+  "config": {
+    "host": "127.0.0.1",
+    "port": 56376,
+    "clients": 4,
+    "duration": 0.2,
+    "interval": 1.0,
+    "arrival": "burst",
+    "arrival_seconds": 0.2,
+    "disconnect_rate": 0.0,
+    "reconnect_max": 2,
+    "submit_spread": 0.0,
+    "slow_client_ms": 0,
+    "timeout": 10,
+    "seed": 1009
+  },
+  "results": {
+    "logins": 4,
+    "reconnects": 0,
+    "saves": 4,
+    "heartbeats": 4,
+    "submits": 4,
+    "errors": 0
+  },
+  "errors_by_type": {},
+  "save_latency": {
+    "count": 4,
+    "mean_ms": 10.6,
+    "p95_ms": 12.92,
+    "p99_ms": 12.92
+  },
+  "submit_latency": {
+    "count": 4,
+    "mean_ms": 15.95,
+    "p95_ms": 18.32,
+    "p99_ms": 18.32
+  },
+  "seed": 1009
+}

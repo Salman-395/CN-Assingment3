@@ -1,0 +1,51 @@
+services:
+  server:
+    container_name: exam-lab-server
+    build:
+      context: ..
+      dockerfile: labnet/Dockerfile
+    environment:
+      ROLE: server
+      SERVER_MODEL: ${SERVER_MODEL:-async}
+      SERVER_BACKLOG: ${SERVER_BACKLOG:-256}
+      SERVER_SOCKET_BUFFER: ${SERVER_SOCKET_BUFFER:-0}
+    sysctls:
+      net.ipv4.tcp_syncookies: ${TCP_SYNCOOKIES:-1}
+      net.ipv4.tcp_max_syn_backlog: ${TCP_MAX_SYN_BACKLOG:-512}
+      net.ipv4.tcp_congestion_control: ${TCP_CONGESTION:-cubic}
+    volumes:
+      - exam-data:/data
+    networks: [exam-lab]
+    cap_add: [NET_RAW]
+    expose: ["9000"]
+    restart: unless-stopped
+  campus:
+    container_name: exam-lab-campus
+    build:
+      context: ..
+      dockerfile: labnet/Dockerfile
+    environment: {ROLE: client}
+    cap_add: [NET_ADMIN]
+    networks: [exam-lab]
+  broadband:
+    container_name: exam-lab-broadband
+    build:
+      context: ..
+      dockerfile: labnet/Dockerfile
+    environment: {ROLE: client}
+    cap_add: [NET_ADMIN]
+    networks: [exam-lab]
+  mobile:
+    container_name: exam-lab-mobile
+    build:
+      context: ..
+      dockerfile: labnet/Dockerfile
+    environment: {ROLE: client}
+    cap_add: [NET_ADMIN]
+    networks: [exam-lab]
+networks:
+  exam-lab:
+    name: exam-lab-isolated
+    internal: true
+volumes:
+  exam-data:

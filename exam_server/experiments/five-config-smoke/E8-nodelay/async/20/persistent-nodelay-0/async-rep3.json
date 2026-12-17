@@ -1,0 +1,59 @@
+{
+  "config": {
+    "host": "127.0.0.1",
+    "port": 63101,
+    "clients": 20,
+    "duration": 0.30000000000000004,
+    "interval": 1.0,
+    "arrival": "uniform",
+    "heartbeat_interval": 10,
+    "arrival_seconds": 1.0,
+    "disconnect_rate": 0.0,
+    "reconnect_max": 2,
+    "submit_spread": 0.0,
+    "mode": "persistent",
+    "hold_until": null,
+    "slow_client_ms": 0,
+    "timeout": 10,
+    "seed": 3027
+  },
+  "results": {
+    "logins": 20,
+    "reconnects": 0,
+    "connections": 20,
+    "saves": 20,
+    "heartbeats": 20,
+    "submits": 20,
+    "errors": 0
+  },
+  "errors_by_type": {},
+  "login_latency": {
+    "count": 20,
+    "mean_ms": 21.66,
+    "p95_ms": 33.36,
+    "p99_ms": 33.36
+  },
+  "save_latency": {
+    "count": 20,
+    "mean_ms": 19.19,
+    "p95_ms": 30.93,
+    "p99_ms": 30.93
+  },
+  "submit_latency": {
+    "count": 20,
+    "mean_ms": 19.97,
+    "p95_ms": 26.45,
+    "p99_ms": 26.45
+  },
+  "submit_ack_window_seconds": 0.885,
+  "submit_ack_first_epoch": 1797527224.0911744,
+  "submit_ack_last_epoch": 1797527224.9766278,
+  "seed": 3027,
+  "experiment": {
+    "server_model": "async",
+    "tcp_nodelay": false,
+    "connection_mode": "persistent",
+    "repetition": 3,
+    "seed": 3027
+  }
+}
