@@ -78,5 +78,4 @@ Connection read timeout: 30 seconds. Listen backlog: 256. Connection cap: config
 
 The implementation checks cover framing, duplicate-save behavior, database reopen, login/save/resume/submit on asyncio, login/save on the threaded server, simulator behavior, metrics CSV, and hard-kill/restart recovery. Target-scale repetitions and isolated-lab evidence are saved under `labnet/evidence/`. See `docs/REQUIREMENTS_TRACEABILITY.md` for the remaining checks and experiments before submission.
 
-AI assistance used: OpenAI Codex assisted with initial implementation. Review and understand the code before submission, as required by the assignment.
 
