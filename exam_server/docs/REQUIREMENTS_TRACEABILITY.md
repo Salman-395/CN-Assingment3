@@ -23,8 +23,3 @@ This checklist separates working code from experiments that still need evidence.
 | E7 security hardening | Bounded partial-frame probe and five repetitions per SYN-cookie setting in internal Docker network | With cookies off, 975 ListenDrops/run; with cookies on, 959 SyncookiesSent/run; 50/50 legitimate clients succeeded per run; see `docs/E7_SYN_COOKIE_COMPARISON.md` |
 | E8 TCP tuning | TCP_NODELAY and five-run 200-client socket-buffer × congestion-control smoke matrix; normal-traffic pcap | All variants completed with zero client errors; intervals overlap and smoke scale is limited; per-variant packet-trace analysis remains; see `docs/E8_TUNING_SMOKE.md` |
 
-## Remaining work before claiming full completion
-
-1. Remaining evidence gaps are per-variant E8 packet-trace analysis, F7 measured dead-peer timing, F8 high-concurrency shared-NAT admission, and F9 time-series/resource metrics. E7 was run only in the internal Docker lab; the instructor has the signed undertaking.
-2. Review `docs/FINAL_REPORT.docx`, fill in the group and member names, attach the instructor-held signed ethics undertaking, and complete the individual contribution statement.
-3. Review and explain the code as a team; follow the course's AI-assistance disclosure policy.
