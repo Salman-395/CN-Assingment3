@@ -43,4 +43,4 @@ For every configuration, retain the command/configuration, random seed, server m
 - `../labnet/evidence/slow-client-smoke.json`: 20 incomplete frames held for four seconds; established server sockets were 0/20/0 before/during/after.
 - `../experiments/e4-smoke/`, `../experiments/e8-smoke/`: tiny connection reuse and TCP_NODELAY smoke outputs.
 
-The E7 SYN-cookie comparison uses the bounded probe in `labnet/syn_probe.py`, limited to 2,048 SYN packets per run and guarded by an internal-network check in the procedure. It was run only in the instructor-approved internal lab; see `docs/E7_SYN_COOKIE_COMPARISON.md` for its settings and limits.
+The E7 SYN-cookie comparison uses the bounded probe in `labnet/syn_probe.py`, limited to 2,048 SYN packets per run and guarded by an internal-network check in the procedure.
